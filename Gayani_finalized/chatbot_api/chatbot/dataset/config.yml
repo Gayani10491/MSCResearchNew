@@ -1,0 +1,27 @@
+language: en
+pipeline:
+  - model: en_core_web_sm
+    name: SpacyNLP
+  - name: SpacyTokenizer
+  - name: SpacyEntityExtractor
+  - name: RegexEntityExtractor
+  - name: CRFEntityExtractor
+  - name: EntitySynonymMapper
+  - name: CountVectorsFeaturizer
+  - name: TFIDFVectorizer
+  - name: CountVectorsFeaturizer
+  - epochs: 100
+    name: DIETClassifier
+  - name: EntitySynonymMapper
+  - epochs: 100
+    name: ResponseSelector
+  - name: FallbackClassifier
+    threshold: 0.3
+  - name: SklearnIntentClassifier
+policies:
+  - name: RulePolicy
+  - name: MemoizationPolicy
+  - epochs: 100
+    max_history: 5
+    name: TEDPolicy
+version: '3.1'

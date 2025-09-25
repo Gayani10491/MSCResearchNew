@@ -1,0 +1,61 @@
+version: '3.1'
+
+stories:
+  - story: greet and vehicle query
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: vehicle_info
+      - action: utter_vehicle_info
+
+  - story: goodbye conversation
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - story: vehicle part inquiry
+    steps:
+      - intent: vehicle_parts
+      - action: utter_vehicle_parts
+
+  - story: modification query
+    steps:
+      - intent: modifications
+      - action: utter_modifications
+
+  - story: price query
+    steps:
+      - intent: price_query
+      - action: utter_price_query
+
+  - story: location query
+    steps:
+      - intent: location_query
+      - action: utter_location_query
+
+  - story: car maintenance query
+    steps:
+      - intent: car_maintenance
+      - action: utter_car_maintenance
+
+  - story: wheel offset modification query
+    steps:
+      - intent: wheel_offset_modifications
+      - action: utter_wheel_offset_modifications
+
+  - story: vehicle comparison
+    steps:
+      - intent: vehicle_comparison
+      - action: utter_vehicle_comparison
+
+  - story: suspension types
+    steps:
+      - intent: suspension_types
+      - action: utter_suspension_types
+
+  - story: help query
+    steps:
+      - intent: help
+      - action: utter_help

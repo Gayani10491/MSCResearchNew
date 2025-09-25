@@ -1,0 +1,109 @@
+version: "3.1"
+nlu:
+  - intent: greet
+    examples:
+      - text: "Hi"
+      - text: "Hello"
+      - text: "Hey there"
+      - text: "Good morning"
+      - text: "Good evening"
+      - text: "How are you?"
+      - text: "What's up?"
+      - text: "How's it going?"
+
+  - intent: goodbye
+    examples:
+      - text: "Goodbye"
+      - text: "See you later"
+      - text: "Bye"
+      - text: "Catch you later"
+      - text: "Take care"
+      - text: "Have a good day"
+      - text: "See you soon"
+
+  - intent: vehicle_info
+    examples:
+      - text: "Tell me about the Toyota Corolla"
+      - text: "What is a Suzuki Wagon R 2016?"
+      - text: "What do you know about the Suzuki Swift 2004?"
+      - text: "Can you explain the Toyota Corolla?"
+      - text: "What is the Toyota Corolla like?"
+      - text: "What’s special about Suzuki Swift 2004?"
+
+  - intent: vehicle_parts
+    examples:
+      - text: "What are suspension springs?"
+      - text: "Tell me about suspension springs for Toyota Corolla"
+      - text: "How does a suspension spring work?"
+      - text: "What are coil springs in a Suzuki Swift?"
+      - text: "What modifications can I make to my car's wheel offset?"
+      - text: "How can I modify the front bumper on my Toyota Corolla?"
+      - text: "Tell me about the shock absorbers for Suzuki Wagon R."
+      - text: "What is the difference between suspension springs and coil springs?"
+      - text: "What does a front bumper do?"
+
+  - intent: modifications
+    examples:
+      - text: "What are wheel cover modifications?"
+      - text: "Can I modify the front bumper of my car?"
+      - text: "Tell me about spoiler and wing modifications"
+      - text: "How to change the wheel offset on my Toyota Corolla?"
+      - text: "What modifications can I make to the suspension of a Suzuki Wagon R?"
+      - text: "What are the benefits of a lowered suspension?"
+      - text: "How can I improve the handling of my Suzuki Swift?"
+      - text: "Can I install a bigger front bumper on my Toyota Corolla?"
+
+  - intent: price_query
+    examples:
+      - text: "How much is a suspension spring for a Toyota Corolla?"
+      - text: "What is the cost of modifying the wheel offset?"
+      - text: "How much does it cost to change the bumper on a Suzuki Swift?"
+      - text: "How much is a coil spring for a Suzuki Wagon R?"
+      - text: "What’s the price for front bumper modification on a Toyota Corolla?"
+
+  - intent: location_query
+    examples:
+      - text: "Where can I buy suspension springs?"
+      - text: "Where can I get modifications for my Toyota Corolla?"
+      - text: "Where to purchase a new front bumper for Suzuki Wagon R?"
+      - text: "Where can I find a good place to buy coil springs?"
+      - text: "Where can I get the best deals for wheel offset modifications?"
+
+  - intent: car_maintenance
+    examples:
+      - text: "How often should I change suspension springs?"
+      - text: "When should I replace the suspension springs of a Suzuki Swift?"
+      - text: "What maintenance does the front bumper need?"
+      - text: "How long do suspension springs last?"
+      - text: "When should I get my car’s shock absorbers checked?"
+      - text: "How often do I need to inspect the wheel offset?"
+
+  - intent: wheel_offset_modifications
+    examples:
+      - text: "What is wheel offset?"
+      - text: "How can I adjust the wheel offset on my Toyota Corolla?"
+      - text: "Tell me more about wheel offset modifications"
+      - text: "How to modify the wheel offset of a Suzuki Wagon R?"
+      - text: "What’s the importance of proper wheel offset?"
+      - text: "How does wheel offset affect performance?"
+
+  - intent: vehicle_comparison
+    examples:
+      - text: "How does the Toyota Corolla compare to the Suzuki Swift?"
+      - text: "What’s better: Suzuki Wagon R or Toyota Corolla?"
+      - text: "Which car is better for city driving: Toyota Corolla or Suzuki Swift 2004?"
+      - text: "How do Toyota Corolla and Suzuki Swift compare in terms of suspension?"
+
+  - intent: suspension_types
+    examples:
+      - text: "What types of suspension springs are there?"
+      - text: "What’s the difference between coil springs and leaf springs?"
+      - text: "How do coil springs work on a Toyota Corolla?"
+      - text: "Are suspension springs different for front and rear?"
+
+  - intent: help
+    examples:
+      - text: "Can you help me with vehicle parts?"
+      - text: "I need assistance with car modifications."
+      - text: "Can you guide me on suspension spring installation?"
+      - text: "What do I need for wheel offset changes?"

@@ -1,0 +1,45 @@
+version: '3.1'
+
+entities:
+  - vehicle
+  - part
+
+intents:
+  - greet
+  - goodbye
+  - vehicle_info
+  - vehicle_parts
+  - modifications
+  - price_query
+  - location_query
+  - car_maintenance
+  - wheel_offset_modifications
+  - vehicle_comparison
+  - suspension_types
+  - help
+
+responses:
+  utter_car_maintenance:
+    - text: "It’s recommended to inspect your suspension springs every 30,000 miles and replace them every 50,000 miles."
+  utter_goodbye:
+    - text: "Goodbye! Have a great day."
+  utter_greet:
+    - text: "Hello! How can I assist you today?"
+  utter_help:
+    - text: "I can assist you with information about vehicle parts, modifications, pricing, or maintenance. How can I help you today?"
+  utter_location_query:
+    - text: "You can purchase suspension springs and other modifications at local auto parts stores or online retailers like Amazon and AutoZone."
+  utter_modifications:
+    - text: "Modifications can include changing wheel offsets, replacing suspension springs, installing spoilers, or modifying front bumpers."
+  utter_price_query:
+    - text: "The price of a suspension spring for a Toyota Corolla typically ranges from $100 to $150, depending on the brand."
+  utter_suspension_types:
+    - text: "There are two main types of suspension springs: coil springs and leaf springs. Coil springs are more common in modern vehicles and provide better ride quality."
+  utter_vehicle_comparison:
+    - text: "The Toyota Corolla is known for its reliability and better fuel efficiency, while the Suzuki Swift 2004 offers a more affordable option with a compact size suitable for city driving."
+  utter_vehicle_info:
+    - text: "The Toyota Corolla is known for its reliability and fuel efficiency. It’s a compact car with excellent performance and resale value."
+  utter_vehicle_parts:
+    - text: "Suspension springs are used to absorb shocks and provide a smoother ride. They are essential components of the suspension system."
+  utter_wheel_offset_modifications:
+    - text: "Wheel offset refers to the distance between the wheel’s mounting surface and the centerline of the wheel. Adjusting it can affect your vehicle's handling and appearance."
